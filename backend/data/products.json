@@ -1,0 +1,38 @@
+
+[
+    {
+        "id": 101,
+        "name": "Wireless Headphones",
+        "price": 1499,
+        "category": "Electronics",
+        "image": "https://m.media-amazon.com/images/I/71XBzSvq-NL.jpg"
+    },
+    {
+        "id": 102,
+        "name": "Classic T-Shirt",
+        "price": 599,
+        "category": "Clothing",
+        "image": "https://www.randbfashion.in/on/demandware.static/-/Sites-randb_master_catalog/default/dw0a99087d/large/8909353170601_1.jpg"
+    },
+    {
+        "id": 103,
+        "name": "Casual Sneakers",
+        "price": 1999,
+        "category": "Footwear",
+        "image": "https://images.skechers.com/image;width=1120,format=auto/183090_BBK_HERO_LG"
+    },
+    {
+        "id": 104,
+        "name": "Smart Watch",
+        "price": 2499,
+        "category": "Electronics",
+        "image": "https://vsprod.vijaysales.com/media/catalog/product/2/5/251715_1_.jpg?optimize=medium&fit=bounds&height=&width="
+    },
+    {
+        "id": 105,
+        "name": "Leather Wallet",
+        "price": 799,
+        "category": "Accessories",
+        "image": "https://img.magnific.com/premium-psd/elegant-brown-leather-bifold-wallet_1385865-7.jpg?semt=ais_hybrid&w=740&q=80"
+    }
+]
